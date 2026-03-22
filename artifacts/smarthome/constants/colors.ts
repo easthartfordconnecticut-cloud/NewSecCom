@@ -1,0 +1,42 @@
+const palette = {
+  navy: "#0A0E1A",
+  navyDark: "#060910",
+  navyMid: "#0F1628",
+  navyLight: "#1A2035",
+  teal: "#00D4C8",
+  tealDim: "#00A89E",
+  blue: "#4B9EFF",
+  blueGlow: "#2979FF",
+  amber: "#FFB800",
+  red: "#FF4B4B",
+  green: "#00E676",
+  purple: "#9B59FF",
+  white: "#FFFFFF",
+  offWhite: "#F0F4FF",
+  gray100: "#E8ECFF",
+  gray200: "#C5CCE8",
+  gray400: "#7B85A8",
+  gray600: "#3A4060",
+  gray700: "#252B42",
+  gray800: "#181E30",
+  wyzeBlue: "#0057FF",
+  geeniGreen: "#00C896",
+};
+
+export default {
+  light: {
+    text: palette.navy,
+    background: palette.white,
+    tint: palette.teal,
+    tabIconDefault: palette.gray400,
+    tabIconSelected: palette.teal,
+  },
+  dark: {
+    text: palette.white,
+    background: palette.navy,
+    tint: palette.teal,
+    tabIconDefault: palette.gray400,
+    tabIconSelected: palette.teal,
+  },
+  palette,
+};
